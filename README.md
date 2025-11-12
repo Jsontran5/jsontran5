@@ -9,7 +9,7 @@ I am a Mathematics of Computation undergraduate at UCLA, also pursuing a Data Sc
   * A cleaner place that showcases all my cool projects!
     
 * [WingstopFreeFries](https://wingstopfreefries.xyz)  
-  * An open-source coupon generator that automates restaurant survey coupons, leading to over $8,000 in savings with over 1,500 uses.
+  * An open-source coupon generator that automates restaurant survey coupons, leading to over $13,000 in savings with over 2,500 uses.
    
 * [ACM at UCLA](https://www.uclaacm.com/)  
   * Contributed to the back-end of the ACM Membership Portal, supporting the largest Computer Science community at UCLA by enabling user authentication, RSVP tracking, and membership management.
