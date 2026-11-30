@@ -2,14 +2,22 @@
 <div align="center">
  
 # Hey there 👋 It's Jason  </div>
-I am a Mathematics of Computation undergraduate at UCLA, also pursuing a Data Science Engineering minor, with a passion for software development. I am excited about exploring various areas of software development, including front-end, back-end, and full-stack development. Additionally, I am deeply interested in data science and the ever-evolving fields of AI and machine learning.
+I'm a **Software Engineer at Parallel Systems** and a recent **UCLA** graduate (Mathematics of Computation w/ a Data Science Engineering minor). Previously, I built full-stack enterprise applications and AI workflows at Hadrian. I'm drawn to high-velocity startup culture and love building 0-to-1 across the stack; from production systems and developer tools to data-driven and AI-powered applications.
 
+---
+### 🎓 Life After College ("Becoming an Adult") Series
+For fun, I'm starting a post-grad series where I vibe-code apps I actually need and think are important for navigating life after college:
+* **Part 1: [Band4Band](https://github.com/Jsontran5/Band4Band)** - *Personal Finance Tracker*  
+  * A free, local-first personal finance tracker built as an alternative to paid SaaS tools like **Monarch Money** and **Origin Financial**.
+  * Features **Plaid integrations** to sync bank, credit, and investment accounts automatically (with full support for manual accounts and local backups)
+  * Track **net worth**, cash flow, holdings, and debt, and budget your way with **zero-dollar ($0-based) budgeting**, **category limits**, and custom monthly percentage breakdowns.
+---
 ### 🚀 Projects I've Worked On:
 * [Personal Portfolio](https://tranjason.me/)  
-  * A cleaner place that showcases all my cool projects!
+  * My corner of the internet showcasing my work, projects, and background!
     
 * [WingstopFreeFries](https://wingstopfreefries.xyz)  
-  * An open-source coupon generator that automates restaurant survey coupons, leading to over $13,000 in savings with over 2,500 uses.
+  * An open-source coupon generator that automates restaurant survey coupons, leading to over $20,000 in savings with over 4,000 uses.
    
 * [ACM at UCLA](https://www.uclaacm.com/)  
   * Contributed to the back-end of the ACM Membership Portal, supporting the largest Computer Science community at UCLA by enabling user authentication, RSVP tracking, and membership management.
