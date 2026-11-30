@@ -2,7 +2,7 @@
 <div align="center">
  
 # Hey there 👋 It's Jason  </div>
-I'm a **Software Engineer at Parallel Systems** and a recent **UCLA** graduate (Mathematics of Computation w/ a Data Science Engineering minor). Previously, I built full-stack enterprise applications and AI workflows at Hadrian. I'm drawn to high-velocity startup culture and love building 0-to-1 across the stack; from production systems and developer tools to data-driven and AI-powered applications.
+I'm a **Software Engineer at Parallel Systems** and a recent **UCLA** graduate (Mathematics of Computation w/ a Data Science Engineering minor). Previously, I built full-stack enterprise applications and AI workflows at **Hadrian**. I'm drawn to high-velocity startup culture and love building 0-to-1 across the stack; from production systems and developer tools to data-driven and AI-powered applications.
 
 ---
 ### 🎓 Life After College ("Becoming an Adult") Series
