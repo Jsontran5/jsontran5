@@ -8,7 +8,7 @@ I'm a **Software Engineer at Parallel Systems** and a recent **UCLA** graduate (
 ### 🎓 Life After College ("Becoming an Adult") Series
 For fun, I'm starting a post-grad series where I vibe-code apps I actually need and think are important for navigating life after college:
 * **Part 1: [Band4Band](https://github.com/Jsontran5/Band4Band)** - *Personal Finance Tracker*  
-  * A free, local-first personal finance tracker built as an alternative to paid SaaS tools like **Monarch Money** and **Origin Financial**.
+  * A 100% free, local-first personal finance tracker built as an alternative to paid SaaS tools like **Monarch Money** and **Origin Financial**.
   * Features **Plaid integrations** to sync bank, credit, and investment accounts automatically (with full support for manual accounts and local backups)
   * Track **net worth**, cash flow, holdings, and debt, and budget your way with **zero-dollar ($0-based) budgeting**, **category limits**, and custom monthly percentage breakdowns.
 ---
